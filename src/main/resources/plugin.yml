@@ -1,0 +1,14 @@
+name: Hellish
+version: 1.0.0
+main: com.hellish.Hellish
+api-version: '1.21'
+description: Turn into spinning hellish particles and send Overlord messages.
+commands:
+  hellish:
+    description: Toggle hellish particle form, or send an Overlord message.
+    usage: /hellish | /hellish text <player> <message>
+    permission: hellish.use
+permissions:
+  hellish.use:
+    description: Allows use of /hellish
+    default: op
