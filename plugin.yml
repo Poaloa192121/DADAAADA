@@ -1,0 +1,21 @@
+name: Hellish
+version: 1.0.0
+main: com.hellish.Hellish
+api-version: '1.21'
+description: Hellish particle form, Overlord messages, and the Hellfire Shard.
+commands:
+  hellish:
+    description: Toggle hellish particle form, or send an Overlord message.
+    usage: /hellish | /hellish text <player> <message>
+    permission: hellish.use
+  hellfire:
+    description: Lift a player 5 blocks and fuse an echo shard into them.
+    usage: /hellfire <player>
+    permission: hellfire.use
+permissions:
+  hellish.use:
+    description: Allows use of /hellish
+    default: op
+  hellfire.use:
+    description: Allows use of /hellfire
+    default: op
